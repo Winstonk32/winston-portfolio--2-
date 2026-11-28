@@ -2,7 +2,7 @@
 const EMAILJS = { publicKey: 'vJOPnFE-RkLUCExRl', 
   serviceId: 'service_zd6eifc',
    templateId: 'template_y1uquge' };
-const MAIL_TO = 'your.email@example.com'; /* used when EmailJS is not set up */
+const MAIL_TO = 'winstonkigonya4@gmail.com'; /* used when EmailJS is not set up */
 
 const root = document.documentElement;
 const $ = id => document.getElementById(id);
