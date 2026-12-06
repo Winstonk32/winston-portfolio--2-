@@ -3,19 +3,34 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Winston | International Studies student and web developer</title>
-<meta name="description" content="Winston is an International Studies student at Strathmore University in Nairobi and specializes in frontend websites .">
-<meta name="theme-color" content="#0d5c63">
+<title>Winston | International Relations, Security and Web Development</title>
+<meta name="description" content="International relations enthusiast and degree pursuer at Strathmore University. Tech and research driven, with a focus on intelligence, security and conflict. I build websites with React and Django.">
+<link rel="canonical" href="https://winston-portfolio-2.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Winston">
+<meta property="og:title" content="Winston | International Relations, Security and Web Development">
+<meta property="og:description" content="International relations enthusiast and degree pursuer at Strathmore University. Tech and research driven, with a focus on intelligence, security and conflict. I build websites with React and Django.">
+<meta property="og:url" content="https://winston-portfolio-2.vercel.app/">
+<meta property="og:image" content="https://winston-portfolio-2.vercel.app/assets/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Winston, International relations, security and web development, Strathmore University, Nairobi">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Winston | International Relations, Security and Web Development">
+<meta name="twitter:description" content="International relations enthusiast and degree pursuer at Strathmore University. Tech and research driven, with a focus on intelligence, security and conflict. I build websites with React and Django.">
+<meta name="twitter:image" content="https://winston-portfolio-2.vercel.app/assets/images/og-image.jpg">
+<meta name="theme-color" content="#0a1113">
 <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
-<script>try{var t=localStorage.getItem('theme');if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t}catch(e){}</script>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Serif:ital@0;1&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme')||'dark';document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme='dark'}</script>
 <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body class="is-home">
+<div class="progress" id="progress" aria-hidden="true"></div>
 <a class="skip" href="#main">Skip to content</a>
 <header class="header" id="header">
 <nav class="nav shell" aria-label="Main">
@@ -28,59 +43,70 @@
 </nav>
 </header>
 <main id="main">
-<section class="hero shell" id="home">
-<h1 class="hero__title">I’m Winston. I study International Studies and web development.</h1>
-<p class="hero__text">I’m a second-year International Studies student at Strathmore University in Nairobi. This Portfolio covers who I am, what I work with, and how to get in touch.</p>
+<section class="hero" id="home">
+<div class="hero__inner shell">
+<div class="hero__copy">
+<h1 class="hero__title"><span class="ln" style="--i:0"><span>I’m <em>Winston.</em></span></span><span class="ln" style="--i:1"><span>I study International</span></span><span class="ln" style="--i:2"><span>Studies and web</span></span><span class="ln" style="--i:3"><span>development.</span></span></h1>
+<p class="hero__text">Second-year International Studies student at Strathmore University, Nairobi.</p>
+<p class="ticker"><span class="ticker__label">Interested in</span><span class="sr">international relations, AI regulation, Technology, security, conflict and research</span><span class="ticker__win" aria-hidden="true"><span class="ticker__list"><b>international relations</b><b>AI regulation</b><b>Technology</b></b><b>security</b><b>conflict</b><b>research</b><b>international relations</b></span></span></p>
 <div class="hero__actions"><a class="btn btn--solid" href="#contact">Contact me</a><a class="textlink" href="#skills">See what I work with</a></div>
-<dl class="hero__facts">
+</div>
+<figure class="hero__photo" id="portrait"><span class="hero__block"></span><img src="assets/images/profile4.jpeg" alt="Winston in a dark suit and burgundy sweater vest" width="720" height="900" decoding="async" fetchpriority="high"><span class="portrait__fallback" aria-hidden="true">W</span></figure>
+</div>
+<dl class="facts-bar shell">
 <div><dt>Studying</dt><dd>Bachelor of International Studies, Year 2</dd></div>
 <div><dt>University</dt><dd>Strathmore University</dd></div>
 <div><dt>Based in</dt><dd>Nairobi, Kenya</dd></div>
-<div><dt>Builds with</dt><dd>Front-end and Back-end </dd></div>
+<div><dt>Builds with</dt><dd>Front-end and Back-end</dd></div>
 </dl>
 </section>
-<section class="block" id="about"><div class="shell"><h2 class="block__label">About</h2><div class="block__body">
-<p class="statement">I read the world through international relations, and I build with code.</p>
-<div class="about">
-<ul class="facts">
-<li><h3>The degree</h3><p>I’m a second-year Bachelor of International Studies student at Strathmore University in Nairobi, originally from Uganda. I came for the big questions: who holds power, who gets left out, and why.</p></li>
-<li><h3>The obsession</h3><p>Intelligence, security and conflict. How states gather information, read threats, and drift toward or away from war. It’s the part of the field I keep reading about long after the reading list ends.</p></li>
-<li><h3>The method</h3><p>I want evidence first, then a tool to make it clear. That’s why I research seriously and also build websites. Both are about turning something complicated into something people can follow.</p></li>
-<li><h3>Off the screen</h3><p>Through Service Based Learning I did hands-on childcare at New Life Home Trust in Kilimani. It taught me patience, and how to explain things simply.</p></li>
+
+<section class="block" id="about"><div class="shell">
+<p class="kicker">About</p>
+<h2 class="statement" data-reveal>I read the world through international relations, and I build with code.</h2>
+<ul class="facts" data-stagger>
+<li><h3>The degree</h3><p>Second-year Bachelor of International Studies student at Strathmore University in Nairobi, originally from Uganda.</p></li>
+<li><h3>The obsession</h3><p>Intelligence, security and conflict: how states read threats and drift toward or away from war.</p></li>
+<li><h3>The method</h3><p>Evidence first, then a tool to make it clear. Research and websites both make complicated things easy to follow.</p></li>
+<li><h3>Off the screen</h3><p>Hands-on childcare at New Life Home Trust through Strathmore's Service Based Learning programme.</p></li>
 </ul>
-<figure class="portrait" id="portrait"><img src="assets/images/profile.jpg" alt="Winston in a dark suit and burgundy sweater vest" width="720" height="900" decoding="async"><span class="portrait__fallback" aria-hidden="true">W</span></figure>
-</div></div></div></section>
-<section class="block" id="skills"><div class="shell"><h2 class="block__label">Skills</h2><div class="block__body">
-<h3 class="sub">Web development</h3>
-<ul class="langs">
+</div></section>
+
+<section class="block" id="skills"><div class="shell">
+<p class="kicker">Skills</p>
+<h2 class="display" data-reveal>Web development.</h2>
+<ul class="langs" data-stagger>
 <li><span class="langs__kind">Markup</span><strong>HTML</strong></li>
 <li><span class="langs__kind">Styling</span><strong>CSS</strong></li>
 <li><span class="langs__kind">Scripting</span><strong>JavaScript</strong></li>
 <li><span class="langs__kind">Back end</span><strong>Python</strong></li>
 </ul>
-<p class="stack"><span>React</span><span>Vite</span><span>Redux</span><span>Tailwind CSS</span><span>Django</span></p>
-<h3 class="sub">Beyond the code</h3>
-<ul class="identity">
-<li><strong>International relations </strong> enthusiast</li>
+<p class="stack" data-reveal><span>React</span><span>Vite</span><span>Redux</span><span>Tailwind CSS</span><span>Django</span></p>
+<h2 class="display display--sm" data-reveal>Beyond the code.</h2>
+<ul class="identity" data-stagger>
+<li><strong>International relations</strong> enthusiast</li>
 <li><strong>Tech and research</strong> driven</li>
 <li><strong>Intelligence, security</strong> and conflict enthusiast</li>
 </ul>
-</div></div></section>
-<section class="block" id="contact"><div class="shell"><h2 class="block__label">Contact</h2><div class="block__body"><div class="contact">
-<div class="prose">
+</div></section>
+
+<section class="block" id="contact"><div class="shell">
+<p class="kicker">Contact</p>
+<h2 class="display" data-reveal>Let’s talk.</h2>
+<div class="contact">
+<div class="contact__info" data-reveal>
 <p class="lead">For internships, collaborations or questions, send a message. I read everything and reply myself.</p>
-<dl class="defs defs--tight">
-<div><dt>Email</dt><dd><a href="mailto:winstonkigonya4@gmail.com">winstonkigonya4@gmail.com</a></dd></div>
-<div><dt>Location</dt><dd>Nairobi, Kenya</dd></div>
-</dl>
+<a class="mail" href="mailto:winstonkigonya4@gmail.com">winstonkigonya4@gmail.com</a>
+<p class="where">Nairobi, Kenya</p>
 <p class="note">Your details are used only to reply to you. Read the <a href="privacy.html">Privacy Policy</a>.</p>
 </div>
-<form class="form" id="contact-form" novalidate>
+<form class="form" id="contact-form" novalidate data-reveal>
 <div class="form__field"><label for="f-name">Name</label><input id="f-name" type="text" name="from_name" autocomplete="name" required aria-describedby="err-name"><p class="form__error" id="err-name"></p></div>
 <div class="form__field"><label for="f-email">Email</label><input id="f-email" type="email" name="from_email" autocomplete="email" required aria-describedby="err-email"><p class="form__error" id="err-email"></p></div>
 <div class="form__field"><label for="f-msg">Message</label><textarea id="f-msg" name="message" rows="6" required aria-describedby="err-msg"></textarea><p class="form__error" id="err-msg"></p></div>
 <div class="form__foot"><button type="submit" class="btn btn--solid" id="form-btn">Send message</button><p class="form__status" id="form-status" role="status" aria-live="polite"></p></div>
-</form></div></div></div></section>
+</form></div>
+</div></section>
 </main>
 <footer class="footer">
 <div class="shell footer__inner">

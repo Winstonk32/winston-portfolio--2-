@@ -1,7 +1,5 @@
 /* EmailJS settings. Replace with your own values (see README.md). */
-const EMAILJS = { publicKey: 'vJOPnFE-RkLUCExRl', 
-  serviceId: 'service_zd6eifc',
-   templateId: 'template_y1uquge' };
+const EMAILJS = { publicKey: 'YOUR_PUBLIC_KEY', serviceId: 'YOUR_SERVICE_ID', templateId: 'YOUR_TEMPLATE_ID' };
 const MAIL_TO = 'winstonkigonya4@gmail.com'; /* used when EmailJS is not set up */
 
 const root = document.documentElement;
@@ -45,6 +43,30 @@ if (portrait) {
   const miss = () => portrait.classList.add('no-img');
   img.addEventListener('error', miss);
   if (img.complete && img.naturalWidth === 0) miss();
+}
+
+
+/* Scroll progress bar */
+const progress = $('progress');
+if (progress) {
+  const upd = () => {
+    const max = document.documentElement.scrollHeight - innerHeight;
+    progress.style.setProperty('--p', max > 0 ? Math.min(scrollY / max, 1) : 0);
+  };
+  addEventListener('scroll', upd, { passive: true }); upd();
+}
+
+/* Reveal elements once as they enter view; groups stagger */
+document.querySelectorAll('[data-stagger]').forEach(g => {
+  [...g.children].forEach((c, i) => { c.setAttribute('data-reveal', ''); c.style.setProperty('--d', i * 0.12 + 's'); });
+});
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }), { threshold: 0.2, rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('[data-reveal]').forEach(el => io.observe(el));
+} else {
+  document.querySelectorAll('[data-reveal]').forEach(el => el.classList.add('in'));
 }
 
 /* Year */
